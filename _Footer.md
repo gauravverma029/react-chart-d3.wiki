@@ -1,0 +1,1 @@
+Search Page and Apartment View Page
